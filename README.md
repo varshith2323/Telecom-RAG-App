@@ -126,3 +126,5 @@ python data/generate_pdf.py
 ```
 
 After regenerating, re-run the corresponding ingest script.
+
+App URL:https://telecom-rag-app-dmkdwhhxbubochzpypqqro.streamlit.app/

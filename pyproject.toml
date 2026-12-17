@@ -1,0 +1,29 @@
+[project]
+name = "telecom-rag-app"
+version = "0.1.0"
+description = "Telecom RAG Application"
+readme = "README.md"
+authors = [
+    { name = "Varshith Raj", email = "varshithraj997@gmail.com" }
+]
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "langchain-core",
+    "langchain-chroma",
+    "langchain-openrouter",
+    "langchain-huggingface",
+    "langchain-community",
+    "langchain-text-splitters",
+    "sentence-transformers",
+    "pandas",
+    "python-dotenv",
+    "streamlit",
+    "pypdf",
+]
+
+[project.scripts]
+telecom-rag-app = "telecom_rag_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

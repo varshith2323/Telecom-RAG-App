@@ -1,0 +1,53 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+
+# Credential and private key files
+credentials.json
+client_secret*.json
+service-account*.json
+*_credentials.*
+*_secret.*
+*_secrets.*
+*_token.*
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.jks
+*.keystore
+
+# Local credential stores and personal files
+.ssh/
+.aws/
+.azure/
+.config/gcloud/
+personal/
+private/
+secrets/
+
+# Local logs and operating system files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
